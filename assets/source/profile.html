@@ -29,32 +29,42 @@ h1, h2 { letter-spacing: -0.025em; line-height: 1; font-weight: 700; }
 .card { width: 415px; height: 300px; color: var(--ink); }
 .card h2 { left: 26px; top: 27px; font-size: 31px; }
 .card p { left: 26px; top: 69px; width: 330px; font-size: 16.5px; font-weight: 500; line-height: 1.36; }
+/* Where each project comes from, in words, always beside its name. */
+.card h2 { display: flex; align-items: center; gap: 12px; }
+.card h2 span { display: flex; align-items: center; gap: 5px; padding: 0 10px 0 8px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px var(--edge); font-size: 12.5px; font-weight: 600; line-height: 24px; letter-spacing: 0; white-space: nowrap; }
+.card h2 .own { padding-left: 10px; }
+.card h2 svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.7; }
 .tags { left: 26px; bottom: 24px; display: flex; gap: 7px; }
 .tags span { padding: 5px 11px 5px; border-radius: 99px; background: var(--tag); font-size: 13px; font-weight: 600; line-height: 17px; white-space: nowrap; }
 
-#aero { width: 850px; height: 340px; --ink: #fff; --tag: rgba(255, 255, 255, .17); background: linear-gradient(150deg, #3a70f5, #1b43c2); }
+#aero { width: 850px; height: 340px; --ink: #fff; --edge: rgba(255, 255, 255, .42); --tag: rgba(255, 255, 255, .17); background: linear-gradient(150deg, #3a70f5, #1b43c2); }
 #aero h2 { left: 40px; top: 118px; font-size: 40px; }
 #aero .mark { left: 40px; top: 38px; width: 62px; filter: drop-shadow(0 6px 14px rgba(5, 15, 70, .4)); }
 #aero p { left: 40px; top: 171px; width: 310px; font-size: 17px; }
 #aero .tags { left: 40px; bottom: 36px; }
 #aero .window { left: 370px; top: 40px; width: 760px; }
 
-#atlas { --ink: #f4fff4; --tag: rgba(255, 255, 255, .15); background: linear-gradient(165deg, #1f7a58, #0f5140); }
+#atlas { --ink: #f4fff4; --edge: rgba(255, 255, 255, .4); --tag: rgba(255, 255, 255, .15); background: linear-gradient(165deg, #1f7a58, #0f5140); }
 #atlas img { filter: drop-shadow(0 12px 16px rgba(0, 30, 20, .35)); }
 
-#atelier { --ink: #3b1204; --tag: rgba(80, 22, 0, .13); background: linear-gradient(165deg, #ffa27a, #ff7f50); }
+#atelier { --ink: #3b1204; --edge: rgba(80, 22, 0, .36); --tag: rgba(80, 22, 0, .13); background: linear-gradient(165deg, #ffa27a, #ff7f50); }
 #atelier .bar { left: 26px; top: 161px; width: 612px; filter: drop-shadow(0 16px 20px rgba(90, 25, 0, .42)); }
 #atelier .mark { right: 22px; top: 20px; width: 62px; }
 
-#volcanic { --ink: #fff3ec; --tag: rgba(255, 255, 255, .13); background: #111119; }
+#volcanic { --ink: #fff3ec; --edge: rgba(255, 220, 200, .36); --tag: rgba(255, 255, 255, .13); background: #111119; }
 #volcanic::after { content: ""; position: absolute; inset: 0; border-radius: 18px; box-shadow: inset 0 0 0 1px rgba(255, 150, 90, .2); }
-#volcanic .fire { right: -52px; bottom: 0; width: 414px; image-rendering: pixelated; }
-#volcanic .fade { inset: 0; background: linear-gradient(100deg, #111119 26%, rgba(17, 17, 25, 0) 66%), linear-gradient(#111119 24%, rgba(17, 17, 25, 0) 58%); }
+#volcanic .fire { right: -34px; bottom: -34px; width: 250px; image-rendering: pixelated; }
+#volcanic .fade { inset: 0; background: linear-gradient(90deg, #111119 48%, rgba(17, 17, 25, 0) 80%); }
 
-#codeedit { --ink: #06264d; --tag: rgba(0, 60, 140, .1); background: linear-gradient(165deg, #dff1ff, #a9d8ff); }
-#codeedit .mark { right: -14px; bottom: -34px; width: 226px; }
+/* The second row is half as tall: these two matter less, and they say so by their size. */
+.small { height: 168px; }
+.small h2 { top: 24px; font-size: 24px; }
+.small p { top: 57px; font-size: 15px; }
+.small .tags { bottom: 20px; }
+#sonora { --ink: #06323d; --tag: rgba(0, 70, 90, .1); --edge: rgba(0, 70, 90, .3); background: linear-gradient(165deg, #e6f7fb, #b4e4ef); }
+#sonora .mark { right: 22px; bottom: 20px; width: 60px; filter: drop-shadow(0 8px 14px rgba(0, 60, 80, .22)); }
 
-#tools { width: 850px; height: 152px; border-radius: 0; overflow: visible; }
+#tools { width: 850px; height: 204px; border-radius: 0; overflow: visible; }
 #tools .row { position: static; display: grid; grid-template-columns: 92px 1fr; align-items: center; height: 38px; margin-bottom: 14px; }
 #tools b { font-size: 16px; font-weight: 600; color: var(--soft); }
 #tools .row div { display: flex; gap: 9px; }
@@ -94,25 +104,26 @@ h1, h2 { letter-spacing: -0.025em; line-height: 1; font-weight: 700; }
   <div class="words"><h1>Théo Schneider</h1><div class="role">App and web developer</div>
   <div class="now">I make native apps and websites that feel fast and look right.</div></div>
   <div class="window"><img class="day" src="aero-light.png"><img class="night" src="aero-dark.png"></div>
-  <div class="dock"><img src="aero.svg"><img src="folder.svg"><img src="atelier.svg"><span class="pixel"></span><img src="codeedit-icon.png"></div>
+  <div class="dock"><img src="aero.svg"><img src="folder.svg"><img src="atelier.svg"><span class="pixel"></span></div>
 </section>
 
-<section class="scene card" id="aero"><img class="mark" src="aero.svg"><h2>AERO</h2><p>A fast, calm browser for Windows.<br>Native shell, real Chromium.</p><div class="tags"><span>Rust</span><span>Direct2D</span><span>Chromium</span></div><div class="window"><img src="aero-immersive.png"></div></section>
+<section class="scene card" id="aero"><img class="mark" src="aero.svg"><h2>AERO<span class="own">Original</span></h2><p>A fast, calm browser for Windows.<br>Native shell, real Chromium.</p><div class="tags"><span>Rust</span><span>Direct2D</span><span>Chromium</span></div><div class="window"><img src="aero-immersive.png"></div></section>
 
-<section class="scene card left" id="atlas"><h2>Atlas</h2><p>A native file manager for Windows, redrawn from end to end.</p>
+<section class="scene card right" id="atlas"><h2>Atlas<span><svg viewBox="0 0 16 16"><circle cx="4" cy="3.2" r="1.9"/><circle cx="12" cy="3.2" r="1.9"/><circle cx="8" cy="12.8" r="1.9"/><path d="M4 5.1v.9a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-.9M8 8v2.9"/></svg>Fork</span></h2><p>A native file manager for Windows, redrawn from end to end.</p>
   <img src="drawer.svg" style="width:118px;right:128px;bottom:52px"><img src="map.svg" style="width:104px;right:22px;bottom:92px"><img src="compass.svg" style="width:132px;right:-18px;bottom:-14px">
   <div class="tags"><span>Rust</span><span>GPUI</span></div></section>
 
-<section class="scene card right" id="atelier"><img class="mark" src="atelier.svg"><h2>Atelier</h2><p style="width:270px">A floating, fully customisable taskbar for Windows 11.</p><img class="bar" src="atelier-bar.png"><div class="tags"><span>Rust</span><span>Direct2D</span></div></section>
+<section class="scene card left" id="atelier"><img class="mark" src="atelier.svg"><h2>Atelier<span class="own">Original</span></h2><p style="width:270px">A floating, fully customisable taskbar for Windows 11.</p><img class="bar" src="atelier-bar.png"><div class="tags"><span>Rust</span><span>Direct2D</span></div></section>
 
-<section class="scene card left" id="volcanic"><img class="fire" src="volcano.png"><div class="fade"></div><h2>Volcanic</h2><p style="width:290px">A Vulkan renderer for Minecraft, with its own shaders.</p><div class="tags"><span>Java</span><span>Vulkan</span><span>GLSL</span></div></section>
+<section class="scene card small left" id="volcanic"><img class="fire" src="volcano.png"><div class="fade"></div><h2>Volcanic<span class="own">Former fork</span></h2><p style="width:270px">A Vulkan renderer for Minecraft, with its own shaders.</p><div class="tags"><span>Java</span><span>Vulkan</span><span>GLSL</span></div></section>
 
-<section class="scene card right" id="codeedit"><h2>CodeEditAi</h2><p style="width:300px">A native code editor for macOS with a Claude agent inside.</p><img class="mark" src="codeedit-icon.png"><div class="tags"><span>Swift</span><span>SwiftUI</span></div></section>
+<section class="scene card small right" id="sonora"><h2>Sonora<span><svg viewBox="0 0 16 16"><circle cx="4" cy="3.2" r="1.9"/><circle cx="12" cy="3.2" r="1.9"/><circle cx="8" cy="12.8" r="1.9"/><path d="M4 5.1v.9a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-.9M8 8v2.9"/></svg>Fork</span></h2><p style="width:320px">A music player, with my change: Spotify playlists play from YouTube Music.</p><img class="mark" src="sonora.svg"><div class="tags"><span>Rust</span></div></section>
 
 <section class="scene" id="tools">
   <div class="row"><b>Apps</b><div><span style="--c:#dea584"><i></i>Rust</span><span style="--c:#f05138"><i></i>Swift</span><span style="--c:#b07219"><i></i>Java</span><span style="--c:#24c8db"><i></i>Tauri</span><span style="--c:#61dafb"><i></i>React Native</span></div></div>
   <div class="row"><b>Web</b><div><span style="--c:#3178c6"><i></i>TypeScript</span><span style="--c:#61dafb"><i></i>React</span><span style="--c:#8a8f98"><i></i>Next.js</span><span style="--c:#38bdf8"><i></i>Tailwind CSS</span><span style="--c:#3ecf8e"><i></i>Supabase</span></div></div>
   <div class="row"><b>Graphics</b><div><span style="--c:#4c8bf5"><i></i>Direct2D</span><span style="--c:#c8232c"><i></i>Vulkan</span><span style="--c:#5686a5"><i></i>GLSL</span></div></div>
+  <div class="row"><b>AI</b><div><span style="--c:#d97757"><i></i>Claude</span></div></div>
 </section>
 <script>
 const [id, theme = "light"] = location.hash.slice(1).split("-");

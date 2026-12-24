@@ -7,5 +7,5 @@ shot() { # name width height
   python3 -c "from PIL import Image; import sys; Image.open(sys.argv[1]+'.png').save('../'+sys.argv[1]+'.webp', quality=92, method=6)" "$1" && rm "$1.png"
 }
 shot hero-light 850 440 & shot hero-dark 850 440 & shot aero 850 340 & shot atlas 425 300 &
-shot atelier 425 300 & shot volcanic 425 300 & shot codeedit 425 300 &
-shot tools-light 850 152 & shot tools-dark 850 152 & wait
+shot atelier 425 300 & shot volcanic 425 168 & shot sonora 425 168 &
+shot tools-light 850 204 & shot tools-dark 850 204 & wait
