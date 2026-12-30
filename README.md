@@ -1,26 +1,27 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp"><img src="assets/hero-day.webp" width="100%" alt="A living room drawn in 3D: my projects stand as record sleeves on the shelves, over a turntable, two speakers and an armchair. Théo Schneider: I make apps and websites, down to the last detail."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.webp"><img src="assets/hello-light.webp" width="100%" alt="Théo Schneider makes a browser, a record player and a file manager."></picture></p>
 
-I'm an app and web developer. I care about how fast software opens, how it moves, and how it looks next to everything else on your desk. The apps are mostly native and written in Rust. The websites and mobile apps are TypeScript and React.
+I'm an app and web developer. I care about how fast software opens, how it moves, and how it looks beside everything else on your desk. My desktop apps are native and written in Rust; my websites and mobile apps are TypeScript and React. I work with the help of [Claude](https://claude.com), Anthropic's AI.
 
-I work with the help of [Claude](https://claude.com), Anthropic's AI.
+<br>
 
-## On the shelf
+<p><a href="https://github.com/NelWenn/aero-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aero-dark.webp"><img src="assets/aero-light.webp" width="100%" alt="AERO: the two wings of its logo, white and pale blue, standing in a stream of blue ink."></picture></a></p>
 
-<p><a href="https://github.com/NelWenn/gramm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gramm-night.webp"><img src="assets/gramm-day.webp" width="33.33%" alt="GRAMM: your music, in a living room."></picture></a><a href="https://github.com/NelWenn/aero-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aero-night.webp"><img src="assets/aero-day.webp" width="33.33%" alt="AERO: a calm browser for Windows."></picture></a><a href="https://github.com/NelWenn/Atelier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atelier-night.webp"><img src="assets/atelier-day.webp" width="33.33%" alt="Atelier: a taskbar for Windows 11."></picture></a></p>
-<p><a href="https://github.com/NelWenn/atlas-filemanager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atlas-night.webp"><img src="assets/atlas-day.webp" width="33.33%" alt="Atlas: a file manager for Windows."></picture></a><a href="https://github.com/NelWenn/Volcanic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/volcanic-night.webp"><img src="assets/volcanic-day.webp" width="33.33%" alt="Volcanic: a Vulkan renderer for Minecraft."></picture></a><a href="https://github.com/NelWenn/CodeEdit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeedit-night.webp"><img src="assets/codeedit-day.webp" width="33.33%" alt="CodeEdit: a macOS code editor with Claude inside."></picture></a></p>
+**AERO** is a fast, calm browser for Windows 11. Tabs live in a sidebar, each part of your life has its own space, ads and trackers are blocked from the start, and a new tab opens on a landscape that follows the hour. The window is drawn natively, the pages by the real Chromium. It is my own project, and the one I work on most.
 
-This page is drawn by GRAMM itself: the room, its light and the sleeves are the app's own. It follows your theme, so switch GitHub to dark and the lamps come on.
+[Download the beta](https://github.com/NelWenn/aero-browser/releases/latest) or [read more about AERO](https://github.com/NelWenn/aero-browser).
 
-## Sleeve notes
+<br>
 
-**[GRAMM](https://github.com/NelWenn/gramm)** plays your streaming library as records, on macOS, Windows and iPhone. Rust, three.js, and a path tracer of its own for the light. It is built on the engine of [Sonora](https://github.com/sonorahq/sonora).
+<p><a href="https://github.com/NelWenn/gramm"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/gramm-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/gramm-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/gramm-dark-moving.webp"><img src="assets/gramm-light-moving.webp" width="100%" alt="GRAMM: a black record turning on a turntable set in walnut. Your music, in a living room."></picture></a></p>
 
-**[AERO](https://github.com/NelWenn/aero-browser)** is a browser with a native shell and the real Chromium inside. My own project. Rust, Direct2D.
+**GRAMM** turns your streaming library into a living room full of records, on Mac, Windows and iPhone. Take a sleeve off the shelf, put the record on, and leave the turntable spinning on your second screen. The app is not on sale yet. It started from the code of [Sonora](https://github.com/sonorahq/sonora).
 
-**[Atelier](https://github.com/NelWenn/Atelier)** replaces the Windows 11 taskbar, Start menu and control centre. My own project. Rust, Direct2D.
+[See GRAMM](https://github.com/NelWenn/gramm).
 
-**[Atlas](https://github.com/NelWenn/atlas-filemanager)** is a file manager whose interface I redrew from end to end. A fork of [neondeex/atlas-filemanager](https://github.com/neondeex/atlas-filemanager). Rust, GPUI.
+<br>
 
-**[Volcanic](https://github.com/NelWenn/Volcanic)** gives Minecraft a Vulkan renderer with its own shaders and lighting. It began as a fork of [VulkanMod](https://github.com/xCollateral/VulkanMod), through [VulkanMod Reforged](https://github.com/TrulyRin/VulkanMod-Reforged). Java, GLSL.
+<p><a href="https://github.com/NelWenn/atlas-filemanager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.webp"><img src="assets/atlas-light.webp" width="100%" alt="The Atlas window: folders and pictures in a grid, and a photo of dunes open beside them."></picture></a></p>
 
-**[CodeEdit](https://github.com/NelWenn/CodeEdit)** puts a Claude agent inside a native macOS editor. A fork of [CodeEdit](https://github.com/CodeEditApp/CodeEdit). Swift.
+**Atlas** is a native file manager for Windows, in a design I redrew from end to end: the window, the views, the menus, the motion and the installer. It is a fork: the engine, the name and the logo come from [Atlas by neondeex](https://github.com/neondeex/atlas-filemanager).
+
+[Download my version](https://github.com/NelWenn/atlas-filemanager/releases/latest) or [read more about it](https://github.com/NelWenn/atlas-filemanager).
