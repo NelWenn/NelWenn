@@ -1,32 +1,26 @@
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img src="assets/hero-light.webp" width="100%" alt="Théo Schneider, app and web developer. I make native apps and websites that feel fast and look right.">
-</picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp"><img src="assets/hero-day.webp" width="100%" alt="A living room drawn in 3D: my projects stand as record sleeves on the shelves, over a turntable, two speakers and an armchair. Théo Schneider: I make apps and websites, down to the last detail."></picture></p>
 
-I build software down to the last detail: how fast it opens, how it moves, how it looks next to the rest of your desktop. Lately that means native Windows apps in Rust, and above all AERO. I also make websites and mobile apps with TypeScript and React.
+I'm an app and web developer. I care about how fast software opens, how it moves, and how it looks next to everything else on your desk. The apps are mostly native and written in Rust. The websites and mobile apps are TypeScript and React.
 
 I work with the help of [Claude](https://claude.com), Anthropic's AI.
 
-## Projects
+## On the shelf
 
-<p><a href="https://github.com/NelWenn/aero-browser"><img src="assets/aero.webp" width="100%" alt="AERO, an original project and my main one: a fast, calm browser for Windows. Native shell, real Chromium. Rust, Direct2D, Chromium."></a></p>
+<p><a href="https://github.com/NelWenn/gramm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gramm-night.webp"><img src="assets/gramm-day.webp" width="33.33%" alt="GRAMM: your music, in a living room."></picture></a><a href="https://github.com/NelWenn/aero-browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aero-night.webp"><img src="assets/aero-day.webp" width="33.33%" alt="AERO: a calm browser for Windows."></picture></a><a href="https://github.com/NelWenn/Atelier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atelier-night.webp"><img src="assets/atelier-day.webp" width="33.33%" alt="Atelier: a taskbar for Windows 11."></picture></a></p>
+<p><a href="https://github.com/NelWenn/atlas-filemanager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atlas-night.webp"><img src="assets/atlas-day.webp" width="33.33%" alt="Atlas: a file manager for Windows."></picture></a><a href="https://github.com/NelWenn/Volcanic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/volcanic-night.webp"><img src="assets/volcanic-day.webp" width="33.33%" alt="Volcanic: a Vulkan renderer for Minecraft."></picture></a><a href="https://github.com/NelWenn/CodeEdit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeedit-night.webp"><img src="assets/codeedit-day.webp" width="33.33%" alt="CodeEdit: a macOS code editor with Claude inside."></picture></a></p>
 
-<p><a href="https://github.com/NelWenn/Atelier"><img src="assets/atelier.webp" width="50%" alt="Atelier, an original project: a floating, fully customisable taskbar for Windows 11. Rust, Direct2D."></a><a href="https://github.com/NelWenn/atlas-filemanager"><img src="assets/atlas.webp" width="50%" alt="Atlas, a fork: a native file manager for Windows, redrawn from end to end. Rust, GPUI."></a></p>
+This page is drawn by GRAMM itself: the room, its light and the sleeves are the app's own. It follows your theme, so switch GitHub to dark and the lamps come on.
 
-### Also
+## Sleeve notes
 
-<p><a href="https://github.com/NelWenn/Volcanic"><img src="assets/volcanic.webp" width="50%" alt="Volcanic, a former fork: a Vulkan renderer for Minecraft, with its own shaders. Java, Vulkan, GLSL."></a><a href="https://github.com/NelWenn/sonora"><img src="assets/sonora.webp" width="50%" alt="Sonora, a fork: a music player, with my change: Spotify playlists play from YouTube Music. Rust."></a></p>
+**[GRAMM](https://github.com/NelWenn/gramm)** plays your streaming library as records, on macOS, Windows and iPhone. Rust, three.js, and a path tracer of its own for the light. It is built on the engine of [Sonora](https://github.com/sonorahq/sonora).
 
-### Original or fork?
+**[AERO](https://github.com/NelWenn/aero-browser)** is a browser with a native shell and the real Chromium inside. My own project. Rust, Direct2D.
 
-- **AERO** and **Atelier** are my own projects. AERO is the one I work on most.
-- **Atlas** is a fork of [neondeex/atlas-filemanager](https://github.com/neondeex/atlas-filemanager), with an interface I redrew.
-- **Volcanic** started as a fork of [VulkanMod](https://github.com/xCollateral/VulkanMod), through [VulkanMod Reforged](https://github.com/TrulyRin/VulkanMod-Reforged). It has changed so much since that it is now its own project.
-- **Sonora** is a fork of [sonorahq/sonora](https://github.com/sonorahq/sonora). I added one thing: your Spotify songs and playlists play from YouTube Music, so a free account is enough.
+**[Atelier](https://github.com/NelWenn/Atelier)** replaces the Windows 11 taskbar, Start menu and control centre. My own project. Rust, Direct2D.
 
-## Tools
+**[Atlas](https://github.com/NelWenn/atlas-filemanager)** is a file manager whose interface I redrew from end to end. A fork of [neondeex/atlas-filemanager](https://github.com/neondeex/atlas-filemanager). Rust, GPUI.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.webp">
-  <img src="assets/tools-light.webp" width="100%" alt="Apps: Rust, Swift, Java, Tauri, React Native. Web: TypeScript, React, Next.js, Tailwind CSS, Supabase. Graphics: Direct2D, Vulkan, GLSL. AI: Claude.">
-</picture>
+**[Volcanic](https://github.com/NelWenn/Volcanic)** gives Minecraft a Vulkan renderer with its own shaders and lighting. It began as a fork of [VulkanMod](https://github.com/xCollateral/VulkanMod), through [VulkanMod Reforged](https://github.com/TrulyRin/VulkanMod-Reforged). Java, GLSL.
+
+**[CodeEdit](https://github.com/NelWenn/CodeEdit)** puts a Claude agent inside a native macOS editor. A fork of [CodeEdit](https://github.com/CodeEditApp/CodeEdit). Swift.
